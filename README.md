@@ -1,5 +1,7 @@
 # Activation Patching & Logit Lens on GPT-2
 
+![Activation Patching](./images/Activation-Patching-Clean-Path.png)
+
 A small mechanistic-interpretability project built with [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens). The repo contains two complementary notebooks: one follows residual-stream information across layers, and the other tests attention-vs-MLP causal recovery at a specific layer.
 
 ## 🗺️ Research Progression & Repository Map
