@@ -76,7 +76,7 @@ pip install -r requirements.txt
 
 ### 2. Run the Experiment
 * **Interactive Walkthrough:** Open `notebooks/Logit_Explosion_Metric.ipynb` to run the clean/corrupted baselines, perform the Layer 4 patch, and visualize patching results across the entire model.
-* **Core Script:** Check out `src/patch.py` to see the underlying hook implementation.
+* **Core Script:** Check out `src/patching_sweep.py` to see the underlying hook implementation.
 
 ---
 
