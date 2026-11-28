@@ -5,7 +5,7 @@
 Large language models often feel like black boxes. You give them a prompt, billions of numbers multiply together, and a word pops out at the end. But if you want to know which specific part of the network actually made a decision, how do you find it?
 
 In mechanistic interpretability, one of the sharpest tools for answering this question is **activation patching** (also known as causal tracing). Instead of just looking at the model's weights, you perform a controlled experiment on a live forward pass—swapping out internal memories mid-thought to see if it changes the model's mind.
-
+Please have a look at [Competing Tokens](https://github.com/fahdev789/activation-patching-gpt2/blob/main/docs/activation-patching.md) blog post for more details.
 
 
 
