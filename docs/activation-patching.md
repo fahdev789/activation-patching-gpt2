@@ -4,7 +4,7 @@ Large language models often feel like black boxes. You give them a prompt, billi
 
 In mechanistic interpretability, one of the sharpest tools for answering this question is **activation patching** (also known as causal tracing). Instead of just looking at the model's weights, you perform a controlled experiment on a live forward pass—swapping out internal memories mid-thought to see if it changes the model's mind.
 
-![Activation Patching Diagram](./images/Layer-4-Patching.png)
+![Activation Patching Diagram](/images/Layer-4-Patching.png)
 
 Here is how activation patching works, step by step, using a simple sentence completion task.
 
