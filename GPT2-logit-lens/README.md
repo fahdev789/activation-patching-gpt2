@@ -1,6 +1,6 @@
 # Activation Patching & Logit Lens on GPT-2
 
-![Activation Patching Flow](./Activation-Patching-Flow.png)
+![Activation Patching Flow](./Layer-3-Patching.png)
 
 A hands-on exploration of **Mechanistic Interpretability (Mech. Interp.)** using [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens). This project investigates how information flows through **GPT-2 Small** and **GPT-2 Medium** using activation patching, logit lens analysis, and direct logit attribution.
 
