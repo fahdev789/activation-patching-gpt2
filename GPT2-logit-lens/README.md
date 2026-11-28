@@ -1,4 +1,4 @@
-# Activation Patching & Logit Lens on GPT-2
+# Activation Contextual Patching
 
 ![Activation Patching Flow](./Layer-3-Patching.png)
 
