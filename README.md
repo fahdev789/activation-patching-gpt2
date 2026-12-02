@@ -7,10 +7,12 @@ Large language models often feel like black boxes. You give them a prompt, billi
 In mechanistic interpretability, one of the sharpest tools for answering this question is **activation patching** (also known as causal tracing). Instead of just looking at the model's weights, you perform a controlled experiment on a live forward pass—swapping out internal memories mid-thought to see if it changes the model's mind.
 Please have a look at [Competing Tokens](https://github.com/fahdev789/activation-patching-gpt2/blob/main/docs/activation-patching.md) blog post for more details.
 
+---
 
+## How do large language models make decisions, and what happens when different sub-components disagree?
 
-
-
+[Contextual Likelihood](https://github.com/fahdev789/activation-patching-gpt2/blob/main/docs/contextual-likelihood.md)
+![Cat vs Catcher](./images/catcher-cat.png)
 
 
 
