@@ -59,6 +59,8 @@ Finally, we check the output logit difference (`dog - cat`) of this patched run 
 | **Drops sharply toward `-1.47`** | That single component in Layer 4 was **causally responsible** for carrying the `"dog"` vs. `"cat"` distinction forward. Overwriting it broke the model's original prediction. |
 | **Stays near `+2.45`** | That component **did not matter** for this task. The rest of the network easily recovered using information routed through other layers or attention heads. |
 
+![Layer 4](./tokens-comparison.png)
+
 ---
 
 ## Try It Yourself
